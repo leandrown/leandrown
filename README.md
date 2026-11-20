@@ -19,7 +19,6 @@ Throughout my career, I have worked across web development, UI/UX, research and 
 - REST APIs
 - Entity Framework
 - Swagger / OpenAPI
-- Windows Applications
 
 ### Current focus
 
@@ -27,6 +26,11 @@ Throughout my career, I have worked across web development, UI/UX, research and 
 - APIs and system integration
 - Legacy application modernization
 - Automation and utilities with PowerShell and C#
+
+### Personal exploration
+
+- Small personal projects in WinForms and WPF/WinUI (non-professional)
+- Native Windows and low-level development explored through MandrillusOS
 
 ### Links
 
@@ -58,6 +62,11 @@ Ao longo da minha trajetória, passei por desenvolvimento web, UI/UX, pesquisa e
 - APIs e integração de sistemas
 - Modernização de aplicações legadas
 - Automação e utilitários com PowerShell e C#
+
+### Exploração pessoal
+
+- Pequenos projetos pessoais em WinForms e WPF/WinUI (não profissionais)
+- Desenvolvimento nativo Windows e de baixo nível explorado através do MandrillusOS
 
 ### Links
 
