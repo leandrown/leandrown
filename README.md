@@ -26,6 +26,7 @@ Throughout my career, I have worked across web development, UI/UX, research and 
 - APIs and system integration
 - Legacy application modernization
 - Automation and utilities with PowerShell and C#
+- AI-assisted development (GitHub Copilot, Claude Code)
 
 ### Personal exploration
 
@@ -62,6 +63,7 @@ Ao longo da minha trajetória, passei por desenvolvimento web, UI/UX, pesquisa e
 - APIs e integração de sistemas
 - Modernização de aplicações legadas
 - Automação e utilitários com PowerShell e C#
+- Desenvolvimento assistido por IA (GitHub Copilot, Claude Code)
 
 ### Exploração pessoal
 
